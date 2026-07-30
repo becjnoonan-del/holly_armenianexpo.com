@@ -1,0 +1,19 @@
+# ArmenianExpo
+
+> Armenian business directory and community events calendar for Glendale, Burbank, Pasadena and Southern California.
+
+ArmenianExpo lists Armenian-owned businesses across Southern California by category
+(restaurants and bakeries, markets, jewelers, rug and antique dealers, auto repair,
+legal and immigration, medical and dental, real estate, insurance, beauty, event halls,
+construction, travel, media and printing) and publishes a calendar of Armenian
+community events, festivals and performances.
+
+Armenian Genocide Remembrance Day (April 24) is listed as a commemoration, not a
+promoted event: no ticketing and no promotional language.
+
+## Key pages
+- Home / directory / events: https://armenianexpo.com/
+
+## Contact
+- Business Expo Center, Anaheim, California: https://www.businessexpocenter.com
+- Free business listing applications: https://www.businessexpocenter.com/apply/
